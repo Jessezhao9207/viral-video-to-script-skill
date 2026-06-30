@@ -1,0 +1,6 @@
+interface:
+  display_name: "爆款视频转脚本"
+  short_description: "把同行爆款拆成原创可拍脚本"
+  default_prompt: "Use $viral-video-to-script to turn a short-video reference into an original shootable script."
+policy:
+  allow_implicit_invocation: true
